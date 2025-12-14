@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Startsida</title>
+    <link rel="stylesheet" href="styles.css"> <!--TODO: png,jpeg,jpg -> webp -->
+
+</head>
+
+<body>
+    <div id="navbar">
+            <div class="navbar-items">
+                <img src="LTH.png" alt="navbar logo" id="logo">
+                <a href="index.html">
+                    <h1>START</h1>
+                </a>
+                <a href="sus_cons.html">
+                    <h1>SOCIALHÅLLBARHET</h1>
+                </a>
+                <a href="kenergi.html">    
+                    <h1>KLIMAT & ENERGI</h1>
+                </a>
+                <a href="soc_sus.html">
+                    <h1>HÅLLBAR KONSUMTION</h1>
+                </a>
+                <a href="biodiv.html">
+                    <h1>BIOLOGISK MÅNGFALD</h1>
+                </a>    
+                <a href="quiz.html">
+                    <h1>QUIZ</h1>
+                </a>
+            
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            </div>
+    </div>
+
+    <div class="content">
+        <div class="content-welcome">
+            <div class="text-section">
+                <h1>VÄLKOMMEN!</h1>
+                <h1>-</h1>
+                <p>Lär dig mer om hållbar utveckling genom fyra centrala teman: klimat & energi, hållbar konsumtion, social hållbarhet, och biologisk mångfald. Här hittar du grundläggande förklaringar, exempel och fördjupningar som hjälper dig förstå hur dessa områden hänger samman och påverkar framtidens samhälle.
+</p>
+            </div>
+            <img src="test.jpg" alt="welcome-image" width="100px" height="100px">
+            
+        </div>
+
+        <div class="hyperlink-grid">
+            <a href="kenergi.html" class="hyperlink-block">
+                <img src="klimat_energi.png" alt="klimat och energi">
+                <p>KLIMAT & ENERGI</p>
+            </a>
+            <a href="soc_sus.html" class="hyperlink-block">
+                <img src="sus_cons.png" alt="sustainable consumption">
+                <p>HÅLLBAR KONSUMTION</p>
+            </a>
+            <a href="sus_cons.html" class="hyperlink-block">
+                <img src="soc_sus.png" alt="social sustainability">
+                <p>SOCIALHÅLLBARHET</p>
+            </a>
+            <a href="biodiv.html" class="hyperlink-block">
+                <img src="biodiv.png" alt="biodiversity">
+                <p>BIOLOGISK MÅNGFALD</p>
+            </a>
+
+        </div>
+    </div>
+    <div class="fn">
+        <img src="glob_goal.png" alt="globala målen">
+        <div class="fn-text">
+            <h1>GLOBALA MÅLEN</h1> 
+            <h1>-</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias aperiam possimus eum amet, natus quasi impedit facilis laudantium magni cumque nesciunt doloribus numquam. Voluptates nisi eaque atque eius dolorem! Consequuntur commodi quisquam sapiente illo totam molestiae laborum minima dignissimos ab.</p>
+        </div>    
+    </div>
+
+
+    <footer>
+        <img src="LTH.png" alt="">
+        <p>© 2025 Lunds Tekniska Högskola</p>
+        <p>Infohållbar AB</p>
+        <p>Dimitri Ceaser Kaiwen Hugo Sayna</p>
+    </footer>
+
+    <script>
+        // Hamburger menu toggle
+        const hamburger = document.getElementById('hamburger');
+        const navbarItems = document.querySelector('.navbar-items');
+        
+        hamburger.addEventListener('click', () => {
+            navbarItems.classList.toggle('active');
+            hamburger.classList.toggle('active');
+        });
+        
+        // Close menu when clicking on a link
+        const navLinks = document.querySelectorAll('.navbar-items a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                navbarItems.classList.remove('active');
+                hamburger.classList.remove('active');
+            });
+        });
+    </script>
+    
+</body>
+
+</html>

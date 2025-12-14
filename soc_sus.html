@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hållbar konsumtion</title>
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+    <div id="navbar">
+            <div class="navbar-items">
+                <img src="LTH.png" alt="navbar logo" id="logo">
+                <a href="index.html">
+                    <h1>START</h1>
+                </a>
+                <a href="sus_cons.html">
+                    <h1>SOCIALHÅLLBARHET</h1>
+                </a>
+                <a href="kenergi.html">    
+                    <h1>KLIMAT & ENERGI</h1>
+                </a>
+                <a href="soc_sus.html">
+                    <h1>HÅLLBAR KONSUMTION</h1>
+                </a>
+                <a href="biodiv.html">
+                    <h1>BIOLOGISK MÅNGFALD</h1>
+                </a>    
+                <a href="quiz.html">
+                    <h1>QUIZ</h1>
+                </a>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+            </div>
+    </div>
+
+    <div class="kenergi-hero">
+        <img src="heroconsumption.png" alt="klimat och energi hero">
+        <div class="kenergi-intro">
+            <h1>HÅLLBAR KONSUMTION</h1>
+            <p>Här får du en mer samlad bild av hållbar konsumtion och verktyg för att förstå hur både individer och samhällen kan bidra till hållbar utveckling genom medvetna konsumtionsval.</p>
+        </div>
+    </div>
+
+    <div class="kenergi-article">
+        <img src="artconsumption.jpg" alt="art image">
+        <div class="article-content">
+            <h2>Hållbar konsumtion</h2>
+            <p>I den tidigare versionen beskrev vi hållbar konsumtion som förståelsen för produktens hela livscykel och hur våra vardagliga val påverkar miljö och samhälle. Här fördjupar vi resonemanget och binder ihop begreppen tydligare.</p>
+            <p>Hållbar konsumtion börjar med insikten att alla produkter har en miljöpåverkan genom hela sin livsresa: från råvaruutvinning till tillverkning, transport, användning och avfall. Detta livscykelperspektiv gör det möjligt att bedöma var den största påverkan uppstår och vilka alternativ som kan minska den. Många produkter som verkar miljövänliga i vardagen har exempelvis en stor klimatpåverkan i produktionsledet, ofta i andra länder. Detta gör konsumtionsbaserade utsläpp till en viktig faktor att förstå.
+</p>
+            <p>Cirkulär ekonomi, som vi introducerade tidigare, är en modell där resurser hålls i kretslopp. Här går vi vidare med att betona hur produkters design spelar en central roll. För att möjliggöra reparation, återbruk och återvinning måste produkter och tjänster utformas med dessa aspekter i åtanke redan från början. Företag kan skapa affärsmodeller baserade på uthyrning, återtillverkning eller delningstjänster, medan konsumenter kan bidra genom att välja begagnade varor eller prioritera lång livslängd framför snabb konsumtion.</p>
+            <p>Modulen tar också upp hur våra livsstilar påverkar miljö och resursförbrukning. Mat, transporter, kläder, elektronik och bostäder är särskilt viktiga områden. Att förändra konsumtionsmönster kräver både individuella val och strukturella förändringar, till exempel bättre tillgång till hållbara alternativ och tydligare information.</p>
+        </div>
+    </div>
+
+    <footer>
+        <img src="LTH.png" alt="">
+        <p>© 2025 Lunds Tekniska Högskola</p>
+        <p>Infohållbar AB</p>
+        <p>Dimitri Ceaser Kaiwen Hugo Sayna</p>
+    </footer>
+
+        <script>
+        // Hamburger menu toggle
+        const hamburger = document.getElementById('hamburger');
+        const navbarItems = document.querySelector('.navbar-items');
+        
+        hamburger.addEventListener('click', () => {
+            navbarItems.classList.toggle('active');
+            hamburger.classList.toggle('active');
+        });
+        
+        // Close menu when clicking on a link
+        const navLinks = document.querySelectorAll('.navbar-items a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                navbarItems.classList.remove('active');
+                hamburger.classList.remove('active');
+            });
+        });
+    </script>
+    
+</body>
+</html>

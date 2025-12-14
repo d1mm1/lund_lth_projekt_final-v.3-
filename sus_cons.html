@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social hållbarhet</title>
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+    <div id="navbar">
+            <div class="navbar-items">
+                <img src="LTH.png" alt="navbar logo" id="logo">
+                <a href="index.html">
+                    <h1>START</h1>
+                </a>
+                <a href="sus_cons.html">
+                    <h1>SOCIALHÅLLBARHET</h1>
+                </a>
+                <a href="kenergi.html">    
+                    <h1>KLIMAT & ENERGI</h1>
+                </a>
+                <a href="soc_sus.html">
+                    <h1>HÅLLBAR KONSUMTION</h1>
+                </a>
+                <a href="biodiv.html">
+                    <h1>BIOLOGISK MÅNGFALD</h1>
+                </a>    
+                <a href="quiz.html">
+                    <h1>QUIZ</h1>
+                </a>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+            </button>
+            </div>
+    </div>
+
+    <div class="kenergi-hero">
+        <img src="hero_suscons.png" alt="klimat och energi hero">
+        <div class="kenergi-intro">
+            <h1>SOCIALHÅLLBARHET</h1>
+            <p>I denna modul får du en helhetssyn på social hållbarhet och varför den är avgörande för att möta framtidens utmaningar.</p>
+        </div>
+    </div>
+
+    <div class="kenergi-article">
+        <img src="artsuscons.png" alt="art image">
+        <div class="article-content">
+            <h2>Klimat & Energi</h2>
+            <p>I den tidigare texten beskrev vi social hållbarhet som en förutsättning för ett stabilt och inkluderande samhälle. Nu fördjupar vi resonemanget och tydliggör varför sociala strukturer är centrala i hållbar utveckling.
+</p>
+            <p>Social hållbarhet handlar om att alla människor ska ha möjlighet att leva ett gott liv med trygghet, hälsa, utbildning och inflytande. Utan dessa förutsättningar kan samhället inte utvecklas långsiktigt. Ojämlikhet, som vi tidigare lyfte, är en nyckelfaktor. När skillnaderna i livsvillkor blir för stora uppstår lätt social oro, minskad tillit och lägre engagemang i samhällsfrågor. Det påverkar både individers livschanser och samhällets sammanhållning.</p>
+            <p>Delaktighet är en annan central aspekt. Ett socialt hållbart samhälle bygger på att människor kan påverka beslut som rör deras vardag, att de har tillgång till information och att de känner sig hörda. Det handlar om demokratiska rättigheter, men också om praktiska möjligheter: utbildning, språkkunskaper, ekonomiska resurser och sociala nätverk påverkar hur delaktig en person kan vara.
+</p>
+            <p>Social hållbarhet kopplas också till större system, som utbildning, arbetsmarknad, bostäder, vård och trygghetssystem. Brister i något av dessa kan skapa långvariga sociala problem. Samtidigt hänger de sociala frågorna ihop med både ekologisk och ekonomisk hållbarhet. Exempelvis kräver klimatomställningen att åtgärder genomförs på ett sätt som inte skapar eller förstärker ojämlikhet.</p>
+        </div>
+    </div>
+
+    <footer>
+        <img src="LTH.png" alt="">
+        <p>© 2025 Lunds Tekniska Högskola</p>
+        <p>Infohållbar AB</p>
+        <p>Dimitri Ceaser Kaiwen Hugo Sayna</p>
+    </footer>
+
+        <script>
+        // Hamburger menu toggle
+        const hamburger = document.getElementById('hamburger');
+        const navbarItems = document.querySelector('.navbar-items');
+        
+        hamburger.addEventListener('click', () => {
+            navbarItems.classList.toggle('active');
+            hamburger.classList.toggle('active');
+        });
+        
+        // Close menu when clicking on a link
+        const navLinks = document.querySelectorAll('.navbar-items a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                navbarItems.classList.remove('active');
+                hamburger.classList.remove('active');
+            });
+        });
+    </script>
+    
+</body>
+</html>

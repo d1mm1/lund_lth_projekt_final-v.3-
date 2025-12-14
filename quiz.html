@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz - Hållbarhet</title>
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+    <div id="navbar">
+            <div class="navbar-items">
+                <img src="LTH.png" alt="navbar logo" id="logo">
+                <a href="index.html">
+                    <h1>START</h1>
+                </a>
+                <a href="sus_cons.html">
+                    <h1>SOCIALHÅLLBARHET</h1>
+                </a>
+                <a href="kenergi.html">    
+                    <h1>KLIMAT & ENERGI</h1>
+                </a>
+                <a href="soc_sus.html">
+                    <h1>HÅLLBAR KONSUMTION</h1>
+                </a>
+                <a href="biodiv.html">
+                    <h1>BIOLOGISK MÅNGFALD</h1>
+                </a>    
+                <a href="quiz.html">
+                    <h1>QUIZ</h1>
+                </a>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+    </div>
+
+    <div class="quiz-container">
+        <h2>Hållbarhetsquiz</h2>
+        
+        <!-- Quiz questions will be populated here -->
+        <div id="quiz"></div>
+        
+        <button id="submit">Skicka in</button>
+        <div id="result"></div>
+        
+        <hr>
+        
+        <h2>Dina framsteg</h2>
+        <p id="progressText">Laddar statistik…</p>
+    </div>
+
+    <script src="projekt.javascript.js"></script>
+    <script>
+        
+        const hamburger = document.getElementById('hamburger');
+        const navbarItems = document.querySelector('.navbar-items');
+        
+        hamburger.addEventListener('click', () => {
+            navbarItems.classList.toggle('active');
+            hamburger.classList.toggle('active');
+        });
+        
+      
+        const navLinks = document.querySelectorAll('.navbar-items a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                navbarItems.classList.remove('active');
+                hamburger.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
